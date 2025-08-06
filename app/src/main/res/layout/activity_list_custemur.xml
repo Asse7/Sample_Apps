@@ -2,7 +2,7 @@
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@drawable/alam"
+    android:background="@drawable/backg"
     android:padding="16dp">
 
     <LinearLayout
@@ -11,9 +11,9 @@
         android:layout_height="wrap_content"
         android:orientation="vertical">
 
-        <!-- Title -->
-        <TextView
 
+        <TextView
+            android:id="@+id/tvTitle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Customers"
@@ -22,30 +22,31 @@
             android:gravity="center"
             android:padding="16dp" />
 
-        <!-- Create Customer Button -->
-        <Button
 
+        <Button
+            android:id="@+id/btnCreateCustomer"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="Create Customer"
-            android:backgroundTint="#15C303"
+            android:backgroundTint="#182428"
             android:textColor="#FFFFFF"
             android:layout_marginBottom="16dp"
             android:padding="12dp"
             />
 
-        <!-- Search -->
-        <EditText
 
+        <EditText
+            android:id="@+id/etSearch"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:hint="Search"
+            android:textColorHint="#FFFFFF"
             android:drawableEnd="@android:drawable/ic_menu_search"
 
             android:padding="12dp"
             android:layout_marginBottom="16dp" />
 
-        <!-- Customer Card -->
+
         <androidx.cardview.widget.CardView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
@@ -53,7 +54,7 @@
             android:elevation="4dp"
             android:padding="16dp"
             android:background="#FFFFFF"
-            android:cardCornerRadius="8dp">
+            >
 
             <LinearLayout
                 android:layout_width="match_parent"
@@ -61,7 +62,7 @@
                 android:orientation="vertical">
 
                 <TextView
-
+                    android:id="@+id/tvCustomerName"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:text="Kang Bahar"
@@ -71,24 +72,24 @@
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Tanggal/Tahun lahir: 09/02/2008" />
+                    android:text="Date of Birth: 09/02/2008" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Nomor Telepon: +63 3 1234 4279" />
+                    android:text="Phone Number: +63 3 1234 4279" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Email: kangbahar24@email.com" />
+                    android:text="Email: testemail@email.com" />
 
                 <TextView
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Bank Account Number: ***********" />
+                    android:text="Bank Account Number: ####-####-####" />
 
-                <!-- Edit & Delete Buttons -->
+
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
@@ -96,17 +97,18 @@
                     android:layout_marginTop="8dp">
 
                     <ImageButton
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:src="@drawable/seting"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:background="?attr/selectableItemBackgroundBorderless"
                         android:contentDescription="Edit"
-                        android:background="?attr/selectableItemBackgroundBorderless" />
+                        android:src="@android:drawable/ic_menu_edit" />
 
                     <ImageButton
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:src="@drawable/back"
+
+                        android:src="@android:drawable/ic_menu_delete"
                         android:contentDescription="Delete"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
                         android:background="?attr/selectableItemBackgroundBorderless" />
                 </LinearLayout>
             </LinearLayout>

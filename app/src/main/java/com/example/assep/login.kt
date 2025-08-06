@@ -23,7 +23,7 @@ class login : AppCompatActivity() {
         dbHelper = UserDatabaseHelper(this)
 
         val username = findViewById<EditText>(R.id.username).toString()
-        val password = findViewById<EditText>(R.id.passwoard).toString()
+        val passwoard= findViewById<EditText>(R.id.password).toString()
 
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main)) { v, insets ->
@@ -32,7 +32,7 @@ class login : AppCompatActivity() {
             insets
         }
 
-        val isValid = dbHelper.checkUser(username, password)
+        val isValid = dbHelper.checkUser(username, passwoard)
         if (isValid) {
             Toast.makeText(this, "Login berhasil", Toast.LENGTH_SHORT).show()
             val intent = Intent(this, list_custemur::class.java)
