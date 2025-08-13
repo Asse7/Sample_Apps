@@ -50,7 +50,7 @@
         android:layout_width="100dp"
         android:layout_height="wrap_content"
         android:layout_centerHorizontal="true"
-        android:text="BACK"
+        android:text="Login"
         android:layout_below="@id/teks"
         android:layout_marginTop="60dp"
         android:backgroundTint="@color/black">
